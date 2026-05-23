@@ -1,0 +1,1 @@
+export const SITE_NAME = "Finora - Finance & Consulting React Next JS Template";
